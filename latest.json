@@ -1,11 +1,11 @@
 {
  "app": "Suzcel",
- "version": "1.6.0",
+ "version": "1.6.1",
  "runtimeVersion": "45.2.0",
- "file": "Suzcel-1.6.0.suzcel-update",
- "url": "https://raw.githubusercontent.com/phkdow/suzcel-updates/main/updates/Suzcel-1.6.0.suzcel-update",
+ "file": "Suzcel-1.6.1.suzcel-update",
+ "url": "https://raw.githubusercontent.com/phkdow/suzcel-updates/main/updates/Suzcel-1.6.1.suzcel-update",
  "page": "https://github.com/phkdow/suzcel-updates/tree/main/setup",
- "size": 845195,
- "sha256": "b295a06373a4c92a1b540e57c4807ad1549aabf96b0cc7fb99d17c388ab0c57c",
- "notes": "・オンラインアップデートに対応しました（表示タブの「更新を確認」。起動時にも自動で確認します）。\n・リボンは常に「ホーム」タブを開いた状態で起動し、折りたたまれなくなりました。\n・リボンのアイコンを10種類から選べるようにしました（表示タブの「アイコン」。標準は「フルーエント二色」）。"
+ "size": 845303,
+ "sha256": "0ae6dbf8576b81965dceb0d41cd30bed8d21946ca6a58adb966d9929758b11e0",
+ "notes": "・「更新を確認」の結果を、画面下のメッセージにも表示するようにしました。"
 }
